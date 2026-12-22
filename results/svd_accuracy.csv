@@ -1,0 +1,61 @@
+solver,condition,median_error,max_error
+"Lanczos, sqrt(eigenvalue)",1,0,2.22045e-16
+"Lanczos, |M v|",1,0,3.33067e-16
+One-sided Jacobi,1,0,2.22045e-16
+LAPACK,1,0,3.33067e-16
+"Lanczos, sqrt(eigenvalue)",10,9.71445e-16,6.52256e-15
+"Lanczos, |M v|",10,1.38778e-16,4.16334e-16
+One-sided Jacobi,10,1.38778e-16,5.55112e-16
+LAPACK,10,2.77556e-16,1.38778e-15
+"Lanczos, sqrt(eigenvalue)",100,4.571e-14,4.63345e-13
+"Lanczos, |M v|",100,3.46945e-16,2.25514e-15
+One-sided Jacobi,100,3.46945e-16,2.94903e-15
+LAPACK,100,1.30104e-15,1.07553e-14
+"Lanczos, sqrt(eigenvalue)",1000,1.08528e-11,7.60726e-11
+"Lanczos, |M v|",1000,3.57787e-15,2.01662e-14
+One-sided Jacobi,1000,4.01155e-15,3.07913e-14
+LAPACK,1000,1.71304e-14,1.39428e-13
+"Lanczos, sqrt(eigenvalue)",10000,8.24278e-10,7.18551e-09
+"Lanczos, |M v|",10000,4.20128e-14,3.10895e-13
+One-sided Jacobi,10000,4.64852e-14,4.88162e-13
+LAPACK,10000,1.31866e-13,7.85911e-13
+"Lanczos, sqrt(eigenvalue)",100000,8.33611e-08,4.91178e-07
+"Lanczos, |M v|",100000,3.62022e-13,3.36204e-12
+One-sided Jacobi,100000,2.8833e-13,3.89042e-12
+LAPACK,100000,1.37753e-12,1.53144e-11
+"Lanczos, sqrt(eigenvalue)",1e+06,6.24023e-06,5.77635e-05
+"Lanczos, |M v|",1e+06,2.90458e-12,2.51442e-11
+One-sided Jacobi,1e+06,3.54992e-12,2.87843e-11
+LAPACK,1e+06,1.67702e-11,1.09094e-10
+"Lanczos, sqrt(eigenvalue)",1e+07,0.000839906,0.00791448
+"Lanczos, |M v|",1e+07,3.6966e-11,3.90199e-10
+One-sided Jacobi,1e+07,4.49683e-11,2.72005e-10
+LAPACK,1e+07,1.09189e-10,1.15806e-09
+"Lanczos, sqrt(eigenvalue)",1e+08,0.0641312,0.492183
+"Lanczos, |M v|",1e+08,4.22711e-10,3.80786e-09
+One-sided Jacobi,1e+08,3.83023e-10,3.1298e-09
+LAPACK,1e+08,8.52161e-10,1.15744e-08
+"Lanczos, sqrt(eigenvalue)",1e+09,1.76113,11.2408
+"Lanczos, |M v|",1e+09,5.25783e-08,1.73851e-06
+One-sided Jacobi,1e+09,4.34804e-09,2.61386e-08
+LAPACK,1e+09,9.16805e-09,8.46998e-08
+"Lanczos, sqrt(eigenvalue)",1e+10,13.4696,113.197
+"Lanczos, |M v|",1e+10,5.30624e-05,0.00233761
+One-sided Jacobi,1e+10,4.42211e-08,2.51428e-07
+LAPACK,1e+10,1.28829e-07,2.34207e-06
+"Lanczos, sqrt(eigenvalue)",1e+11,69.9482,952.543
+"Lanczos, |M v|",1e+11,0.0409827,1.27806
+One-sided Jacobi,1e+11,4.04888e-07,3.41288e-06
+LAPACK,1e+11,1.17695e-06,1.54833e-05
+"Lanczos, sqrt(eigenvalue)",1e+12,1,8378.98
+"Lanczos, |M v|",1e+12,9.9886,70.6303
+One-sided Jacobi,1e+12,3.85517e-06,4.09247e-05
+LAPACK,1e+12,8.68235e-06,8.92913e-05
+"Lanczos, sqrt(eigenvalue)",1e+13,1,80721.7
+"Lanczos, |M v|",1e+13,318.321,2129.17
+One-sided Jacobi,1e+13,4.45807e-05,0.000197916
+LAPACK,1e+13,0.000106749,0.00143974
+"Lanczos, sqrt(eigenvalue)",1e+14,45407.1,1.17785e+06
+"Lanczos, |M v|",1e+14,13450.3,121269
+One-sided Jacobi,1e+14,0.000432028,0.00421757
+LAPACK,1e+14,0.000922647,0.0128514
